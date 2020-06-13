@@ -11,3 +11,5 @@ Der fachliche Kontext ist in folgender Abbildung dargestellt.
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Fachlicher%20Kontext.PNG)
 
 Der technische Kontext wird realisiert, in dem den Anforderungen konkrete technische Umsetzungen zugeordnet werden. Diese [technische Kontextabgrenzung](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/TechnischeKontextabgrenzung.xlsx) ermöglicht eine Segmentierung des Projekts in einzelne Arbeitspakete mit konkreten Anforderungen an die jeweilige Umsetzung. 
+
+Für die technischen Umsetzung werden Hardwarekomponenten zugekauft, deren [Datenblätter](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/Datenbl%C3%A4tter) die Spezifikationen der Bauteile erläutern. Als zentrale Steuerung wird ein Raspberry Pi 3B Modell verwendet. 
