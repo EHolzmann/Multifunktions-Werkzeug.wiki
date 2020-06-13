@@ -14,6 +14,9 @@ Der technische Kontext wird realisiert, in dem den Anforderungen konkrete techni
 
 Für die technischen Umsetzung werden Hardwarekomponenten zugekauft, deren [Datenblätter](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/Datenbl%C3%A4tter) die Spezifikationen der Bauteile erläutern. Als zentrale Steuerung wird ein Raspberry Pi 3B Modell verwendet. 
 
+Es sind 6 [Arbeitspakete](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Arbeitspakete/Arbeitspakete.xlsx) definiert worden. Der Inhalt dieser ist kurz beschrieben und die zugehörigen Komponenten sind aufgeführt. Außerdem ist das zuständige Teammitglied angegeben. Die Workload stellt die Arbeitszeit dar und gibt mit den Beginn- und Enddaten eine Schätzung der beanspruchten Zeit an. 
+Des Weiteren sind die [Vor- und Nachbedingungen der Arbeitspakete](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Arbeitspakete/VorNachbedingungenArbeitspakete.xlsx) aufgeführt. Hier ist auch zu erkennen, dass die Arbeitspakete teilweise aufeinander aufbauen und deshalb unter Umständen auf den Abschluss eines Arbeitspaketes gewartet werden muss.
+
 Die [Randbedingungen](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Randbedingungen.xlsx) sind notwendig, um mit einer definierten (Test-)umgebung arbeiten zu können, was die Komplexität der Werkzeug-Plattform verringert.
 
 [Teammanagement-Barometer]
