@@ -10,4 +10,4 @@ Die [Anforderungsliste](https://github.com/EHolzmann/Multifunktions-Werkzeug/blo
 Der fachliche Kontext ist in folgender Abbildung dargestellt.
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Fachlicher%20Kontext.PNG)
 
-Der technische Kontext wird realisiert, in dem den Anforderungen konkrete technische Umsetzungen zugeordnet werden. [Technische Kontextabgrenzung](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/TechnischeKontextabgrenzung.xlsx) Diese technische Zuordnung ermöglicht eine Segmentierung des Projekts in einzelne Arbeitspakete mit konkreten Anforderungen an die jeweilige Umsetzung. 
+Der technische Kontext wird realisiert, in dem den Anforderungen konkrete technische Umsetzungen zugeordnet werden. Diese [technische Kontextabgrenzung](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/TechnischeKontextabgrenzung.xlsx) ermöglicht eine Segmentierung des Projekts in einzelne Arbeitspakete mit konkreten Anforderungen an die jeweilige Umsetzung. 
