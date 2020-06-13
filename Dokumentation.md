@@ -6,3 +6,6 @@ Dieser [Gantt-Chart](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/m
 Dies sind die herausgearbeiteten [Stakeholder](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Stakeholder.xlsx). Es ist nötig diese aufzustellen, um für jeden Beteiligten des Projektes die genauen Anforderungen herauszuarbeiten und alles abzudecken.
 
 Die [Anforderungsliste](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Anforderungen.xlsx) wurde aus den Anforderungen des Auftragstellers erarbeitet. Den Anforderungen sind jeweils Priorität und Verantwortlichkeit zugeordnet. Geringe Prioritäten werden gegebenenfalls erst in zukünftigen Projektphasen realisiert, im der jetzigen Entwicklung steht die wesentliche Funktionalität im Vordergrund.  
+
+Der fachliche Kontext ist in folgender Abbildung dargestellt.
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Fachlicher%20Kontext.PNG)
