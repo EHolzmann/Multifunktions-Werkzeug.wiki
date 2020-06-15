@@ -1,4 +1,4 @@
-Dieses Dokument dient dazu das Bachelorprojekt für das Multifunktionswerkzeug, welches drei verschiedene Tätigkeiten erfüllen kann, zu dokumentieren. 
+Dieses Dokument dient dazu das Bachelorprojekt für das Multifunktions-Werkzeug, welches drei verschiedene Tätigkeiten erfüllen kann, zu dokumentieren. 
 Dabei sind verschiedene Projektmanagement-Methoden angewandt wurden. Dazu zählen ein Gantt-Chart, die Bestimmung der Stakeholder, eine Anforderunganalyse,  eine Kontextabgrenzung und eine Aufstellung der Arbeitspakete. Zusätzlich sind Randbedingungen definiert, ein Teammanagement-Barometer geführt und ein Glossar angefertigt worden. 
 
 Dieser [Gantt-Chart](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Phasenplan_Bachelorprojekt%C3%BCberarbeitet.xlsx) ist für dieses Projekt erstellt worden.
@@ -20,6 +20,23 @@ Des Weiteren sind die [Vor- und Nachbedingungen der Arbeitspakete](https://githu
 Die [Randbedingungen](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Randbedingungen.xlsx) sind notwendig, um mit einer definierten (Test-)umgebung arbeiten zu können, was die Komplexität der Werkzeug-Plattform verringert.
 
 Mittels eines [Teammanagement-Barometer](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Team-Management-Barometer.xlsx) werden während des Projekts Wahrnehmungen der Teammitglieder bezüglich des Projektzustands dokumentiert. Es lassen sich darauf frühzeitig Maßnahmen ableiten, wenn Motivation, Fortschritt oder Ausrichtung des Projekts abnehmen. 
+
+Das Ausführen der verschiedenen Tätigkeiten wird durch einen Aufsatzarm, der den zuständigen Motor mit dem jeweiligen Aufsatz mechanisch verbindet, ermöglicht. 
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Aufsatzarm.jpg) 
+Die Aufsätze werden in die Schelle gesteckt. Somit verläuft der Aufsatzwechsel schnell und einfach, da kein Werkzeug benötigt wird. Alle Aufsätze besitzen ein Rohr mit dem Durchmesser 10mm, um in die Schelle einklinken zu können. Das "Rohr" bei dem Stiftaufsatz ist der Stift selbst mit einem Durchmesser von 10mm.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Schaufel.jpg)
+Die Schaufel dient dazu Papierknäuel vom Bodenaufzuheben. Die Schaufelform ist zu einer Gabel angepasst. So werden Papierknäuel einfacher aufgehoben.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Papierknäuel.jpg)
+Die Schaufel kann maximal ein Papierknäuel eines kompletten DIN-A4 Blattes fassen.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Pieker.jpg)
+Mit dem Pieker werden Zigarettenstummel vom Boden aufgehoben und festgehalten. Durch Heißkleber wird eine Nadel an einem Ende des Rohres befestigt. 
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Stift.jpg)
+Der Stift dient dazu Bilder oder Muster auf dem Untergrund zu malen. Der Stift ist als Filzstift mit den Farben Blau, Rot und Schwarz ausgeführt.
 
 Um die Plattform steuern zu können und somit die Use-Case durchzuführen werden abstrakte Methoden bereitgestellt. Diese stellen die Funktionalitäten der Plattform zur Verfügung. Die Plattform kann vor und zurück bewegt werden, nach links und rechts gedreht und gestoppt werden. Außerdem lassen sich alle Antriebe einzeln um einen gewünschten Winkel rotieren. Der Arm zur Aufsatzhalterung kann auf und ab bewegt werden und eine konfigurierte Ab-Aufbewegung ist in durch die Funktion "piken" implementiert. Eine Detektion von Kollisionsobjekten wird über eine, ab Instanziierung fortlaufende, Ultraschallmessung vorgenommen. Ein minimaler Sicherheitsabstand kann bei der Instanziierung der Klasse "Plattform" vorgegeben werden. Sobald dieser unterschritten wird stoppt die Plattform und lässt sich nur noch rotieren. Zusätzlich kann der zum jeweiligen Zeitpunkt gemessene Abstand abgefragt werden. Die Implementierung ist so aufgebaut, dass die Funktionalität von Motoren (Rotation) und Sensoren (Abstandsmessung) jeweils in einzelnen Klassen zusammengefasst ist. Diese werden dann in weiteren Klassen zu den Funktionalitäten Fortbewegung und Objektdetektion genutzt. Zusammengefügt und genutzt werden diese Funktionalitäten dann in der Klasse Plattform, welche vom Nutzer instanziiert werden kann. Das nachfolgende Klassendiagramm visualisiert den Aufbau der Implementierung. Der [Funktionscode](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/PlattfromCode) wurde in Python geschrieben. 
 
