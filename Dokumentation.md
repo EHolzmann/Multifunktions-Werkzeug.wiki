@@ -49,7 +49,7 @@ Die Halterung für die Aufnahme der einzelnen Werkzeuge, mit denen die Jobs durc
 Dabei handelt es sich um Halterung für die Stromzufuhr der Motoren.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Breadboard.PNG)
-Das Breadboard wird mittels Halterung am Chassi befestigt. 
+Das Breadboard wird mittels Halterung am Chassis befestigt. 
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Halterwerkzeug.PNG)
 Die Aufnahme des vorderen Ultraschallsensores und dem Hubmotor zur Werkzeugaufnahme erfolgt mittels dieser Halterung.
