@@ -10,11 +10,11 @@ Die Stromversorgung besteht aus 2 Teilen. Es wird ein [Akku für den Raspberry P
 
 Die mechanische Montage der Werkzeugplattform wird in folgenden Schritten durchgeführt (Version 1.0, kann noch abgeändert werden, da nicht alle mechanischen Komponenten zur Verfügung stehen).
 
-1.	Verwendete Bauteile: Vorgebohrte Plexiglasplatte, Lenkrolle, 4 x M4 Schraube, 4 x M4 Schraube mit Innengewinde 
+1.	Verwendete Bauteile: Vorgebohrte Plexiglasplatte, Lenkrolle, 4 x M4 Schraube, 12 x M4 Mutter, 2 x M3 Senkkopfschraube, 2 x M3 Mutter, 3 x Lithium-Ionen Akkumulator, Halterung Lithium-Ionen für Akkumulatoren
 
 Am Ende der Plexiglasplatte wird die Lenkrolle über Schrauben befestigt. 
 
-2.	Verwendete Bauteile: Halterung Lithium-Ionen für Akkumulatoren, 3 x Lithium-Ionen Akkumulator, Raspberry-Pi, (4 x M4 Zylinderkopfschraube, 4 x M4 Muttern), 2 x M3 Senkkopfschraube, 2 x M3 Muttern, Unter- und Oberseite Raspberry-Pi Halterung
+2.	Verwendete Bauteile: Raspberry-Pi, (4 x M4 Zylinderkopfschraube, 4 x M4 Muttern), 2 x M3 Senkkopfschraube, 2 x M3 Muttern, Unter- und Oberseite Raspberry-Pi Halterung
 
 Lithium-Akkumulatoren in Halterung einlegen. Anschließend mit M3 Schrauben und Muttern so an Plexiglasplatte befestigen, dass Muttern auf Seite der Lenkrolle angebracht sind. 
 Raspberry-Pi in untere Hälfte der Halterung einlegen, obere Hälfte darauf platzieren und M4 Schrauben so durch Bohrungen führen, dass der Schraubenköpfe in der oberen Halterung des Raspberry-Pis liegen. Anschließend Schrauben durch Bohrungen in Plexiglasplatte führen und mit Muttern fixieren. 
