@@ -6,3 +6,31 @@ Die [Motoren](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/D
 Weiterhin werden 2 [Ultraschallsensoren](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/TechnischeSpezifikationUltraschallSensor.pdf) verwendet. Die Ultraschallsensoren werden nach diesem [Schema](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/AnschlussUltraschallSensor.pdf) verknüpft. Der [Lichtsensor](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/DatenblattLichtsensorADAFRUIT_1980_ENG_TDS.pdf) ist über einen I2C-Bus mit dem Raspberry Pi 3 Model B verbunden. Eine LED wird für Statusanzeigen genutzt. 
 
 Die Stromversorgung besteht aus 2 Teilen. Es wird ein [Akku für den Raspberry Pi](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/DatenblattVoltcraft-pb-14-powerbank-zusatzakku-li-ion-2600-mah.pdf) mit einer Nennspannung von 5 V benutzt. Dieser ist über ein USB-Kabel auf- und entladbar. Die Stromversorgung für die Motoren besteht aus 3 in Reihe geschalteten [Lithium-Ionen Akkus](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/DatenblattLithiumAkku18650.pdf). Die Akkus besitzen eine gesamte Spannung von 10,8 V. Die einzelnen Zellen können mithilfe eines [Ladegeräts](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Datenblätter/Bedienungsanleitung_TechnischeSpezifikation_Ladegerät.pdf) wieder aufgeladen werden.
+
+
+Die mechanische Montage der Werkzeugplattform wird in folgenden Schritten durchgeführt (Version 1.0, kann noch abgeändert werden, da nicht alle mechanischen Komponenten zur Verfügung stehen).
+
+1.	Verwendete Bauteile: Vorgebohrte Plexiglasplatte, Lenkrolle, 4 x M4 Schraube, 4 x M4 Schraube mit Innengewinde 
+
+Am Ende der Plexiglasplatte wird die Lenkrolle über Schrauben befestigt. 
+
+2.	Verwendete Bauteile: Halterung Lithium-Ionen für Akkumulatoren, 3 x Lithium-Ionen Akkumulator, Raspberry-Pi, (4 x M4 Zylinderkopfschraube, 4 x M4 Muttern), 2 x M3 Senkkopfschraube, 2 x M3 Muttern, Unter- und Oberseite Raspberry-Pi Halterung
+
+Lithium-Akkumulatoren in Halterung einlegen. Anschließend mit M3 Schrauben und Muttern so an Plexiglasplatte befestigen, dass Muttern auf Seite der Lenkrolle angebracht sind. 
+Raspberry-Pi in untere Hälfte der Halterung einlegen, obere Hälfte darauf platzieren und M4 Schrauben so durch Bohrungen führen, dass der Schraubenköpfe in der oberen Halterung des Raspberry-Pis liegen. Anschließend Schrauben durch Bohrungen in Plexiglasplatte führen und mit Muttern fixieren. 
+
+3.	Verwendete Bauteile: 3D-gedruckte Halterung zur Aufnahme von Antriebsmotoren und Ultraschallsensor und 5V Akkumulator, 8 x M3 Sechskantschrauben, 2 x Antriebsmotor, 1 x Ultraschallsensor, 4 x M2 Schraube, 4 x M2 Mutter
+
+5V Akkumulator für Raspberry Pi wird in 3D-gedruckter Aufnahme platziert und die zwei Antriebsmotoren werden über jeweils 4 M3 Sechskantschrauben an Halterung befestigt. Der Ultraschallsensor wird in die Halterung zwischen den Antriebsmotoren eingesetzt, so dass der Detektionsbereich nach außen gerichtet ist. Über M2 Schrauben und Halterungen an Halterung fixieren.
+
+4.	Verwendete Bauteile: Halterung für Breadboard, Breadboard, 2 x M4 Schrauben, 2 x M4 Muttern, 2 x M3 Schraube, 2 x M3 Muttern, Plexiglasplatte mit Montage, 3D-gedruckte Halterung zur Aufnahme von Antriebsmotoren und 5V Akkumulator mit Montage  
+
+Die Halterung für das Breadboard mit den Schrauben so an Plexiglasplatte fixieren, dass die Schraubenköpfe in der Aufnahme des Breadboards liegen.  Anschließend M4 Schrauben durch Bohrung in Plexiglasplatte und 3D-gedruckter Halterung führen. Über die Schrauben wird die montierte Halterung am (hinteren?) Ende der Plexiglasplatte befestigt, so dass die Halterung auf derselben Seite angebracht ist wie die Lenkrolle. Die Antriebsmotoren befinden sich dann am Ende der Plattform, der Akkumulator ist zwischen Antriebsmotoren und Lenkrolle platziert. Zusätzlich mit M3 Schrauben das mittig liegende Ende der Halterung so an Plexiglasplatte fixieren, dass Muttern auf der Seite der Lenkrolle liegen. Die Anschlusskabel der Motoren werden durch die (Angabe mm) Bohrung auf die obere Seite der Plexiglasplatte geführt. Daraufhin mit Muttern fixieren.  
+
+5.	Verwendete Bauteile: Hubmotor, 3D-gedruckte Hubmotorhalterung, Hubeinheit, 8 x M3 Schrauben
+
+Mit 2 M3 Schauben wird die Hubmotorhalterung an der Plexiglasplatte befestigt, so dass die Muttern auf einer Seite mit der Lenkrolle sind und der Aufbau der Hubmotorhalterung zum seitlichen Rand der Plexiglasplatte zeigt. Der Hubmotor wird dann mit 4 M3 Schrauben an der 3D-gedruckten Hubmotorhalterung befestigt, so dass der Motor bündig mit den Plexiglasplattenkanten abschließt und die Kabel des Motors in Richtung des Breadboards geführt werden können. Im Anschluss wird mit 2 M3 Schrauben der Flansch der Hubeinheit auf der Antriebswelle des Hubmotors fixiert.
+
+6.	1 x Ultraschallsensor, 4 x M2 Schraube, 4 x M2 Mutter, 2x Felgenmitnehmer (mit passenden Schrauben), 2 x Rad 
+
+Mit M2 Schrauben die Ultraschallsensor an der 3D-gedruckten Ultraschallhalterung so befestigen, dass Schraubenköpfe jeweils auf den Ultraschallsensoren anliegen. Anschließend die Felgenmitnehmer auf Antriebswellen fixieren und Räder aufsetzen.  
