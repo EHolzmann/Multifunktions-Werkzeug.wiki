@@ -45,7 +45,7 @@ Hier erkennt man die Selbs konstruierte Akkuhalterung für die Stromzufuhr des R
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Aufsatzhalter.PNG) 
 Die Halterung für die Aufnahme der einzelnen Werkzeuge, mit denen die Jobs durchgeführt werden.
 
-![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Batteriehalter.PNG])
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Batteriehalter.PNG)
 Dabei handelt es sich um Halterung für die Stromzufuhr der Motoren.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Breadboard.PNG)
