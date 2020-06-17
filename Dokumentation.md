@@ -30,7 +30,7 @@ Die [Randbedingungen](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/
 
 Mittels eines [Teammanagement-Barometers](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Team-Management-Barometer.xlsx) werden während des Projekts Wahrnehmungen der Teammitglieder bezüglich des Projektzustands dokumentiert. Es lassen sich darauf frühzeitig Maßnahmen ableiten, wenn Motivation, Fortschritt oder Ausrichtung des Projekts abnehmen. 
 
-Hier befinden sich die [CAD-Daten](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/CAD-Modell) nachdem der Prototyp gefertigt wurde.
+Hier befinden sich die [CAD-Daten](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/CAD-Modell) nachdem der Prototyp gefertigt werden soll.
 Die folgenden Bilder zeigen den Aufbau des Prototypen in CAD.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-1.PNG)
@@ -55,7 +55,7 @@ Das Breadboard wird mittels Halterung am Chassi befestigt.
 Die Aufnahme des vorderen Ultraschallsensores und dem Hubmotor zur Werkzeugaufnahme erfolgt mittels dieser Halterung.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Motorhalter.PNG)
-Diese Halterung ist zuständig für die Aufnahme der Motoren, des Lichtsensores und des zweiten Ultraschallsensores. Außerdem wird die Akkuhalterung dort befestigt.
+Diese Halterung ist zuständig für die Aufnahme der Antriebsmotoren, des Lichtsensores und des zweiten Ultraschallsensores. Außerdem wird die Akkuhalterung dort befestigt.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-RasperryPi.PNG)
 Hier ist die Halterung des Rasperrys platziert, über der Batteriehalterung.
@@ -68,6 +68,9 @@ Aufbau der Plattform mit Pieker.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Schaufel.PNG)
 Die Schaufel montiert an der Werkzeugaufnahme.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-4.PNG)
+Die Werkzeug-Plattform gezeigt von unten. Man erkennt die Befestigung der einzelnen Teile des Chassis an der Platte. Außerdem erkennt man, wie der Lichtsensor an der unteren Seite der Plattform befestigt ist.
 
 
 Das Ausführen der verschiedenen Tätigkeiten wird durch einen Aufsatzarm, der den zuständigen Motor mit dem jeweiligen Aufsatz mechanisch verbindet, ermöglicht. 
