@@ -70,8 +70,13 @@ Aufbau der Plattform mit Pieker.
 Die Schaufel montiert an der Werkzeugaufnahme.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-4.PNG)
-Die Werkzeug-Plattform gezeigt von unten. Man erkennt die Befestigung der einzelnen Teile des Chassis an der Platte. Außerdem erkennt man, wie der Lichtsensor an der unteren Seite der Plattform befestigt ist.
+Die Werkzeug-Plattform gezeigt von unten. Man erkennt die Befestigung der einzelnen Teile des Chassis an der Platte. Außerdem erkennt man, wie der Lichtsensor an der unteren Seite der Plattform angebracht ist.
 
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-5.PNG)
+Die Werkzeug-Plattform dargestellt von oben. 
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-3.PNG)
+Seitliche Darstellung der Werkzeug-Plattform. 
 
 Das Ausführen der verschiedenen Tätigkeiten wird durch einen Aufsatzarm, der den zuständigen Motor mit dem jeweiligen Aufsatz mechanisch verbindet, ermöglicht. 
 
