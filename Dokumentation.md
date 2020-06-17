@@ -37,7 +37,38 @@ Die folgenden Bilder zeigen den Aufbau des Prototypen in CAD.
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-1.PNG)
 Dies zeigt die komplette Werkzeug-Plattform.
 
-![]()
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Platte.PNG)
+Auf dieser Platte werden die einzelnen Halterungen und Aufnahmen befestigt.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Akkuhalter.PNG)
+Hier erkennt man die Selbs konstruierte Akkuhalterung für die Stromzufuhr des Raspberry Pi.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Aufsatzhalter.PNG) 
+Die Halterung für die Aufnahme der einzelnen Werkzeuge, mit denen die Jobs durchgeführt werden.
+
+![https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Batteriehalter.PNG]
+Dabei handelt es sich um Halterung für die Stromzufuhr der Motoren.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Breadboard.PNG)
+Das Breadboard wird mittels Halterung am Chassi befestigt. 
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Halterwerkzeug.PNG)
+Die Aufnahme des vorderen Ultraschallsensores und dem Hubmotor zur Werkzeugaufnahme erfolgt mittels dieser Halterung.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Motorhalter.PNG)
+Diese Halterung ist zuständig für die Aufnahme der Motoren, des Lichtsensores und des zweiten Ultraschallsensores. Außerdem wird die Akkuhalterung dort befestigt.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-RasperryPi.PNG)
+Hier ist die Halterung des Rasperrys platziert, über die Batteriehalterung.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Pen.PNG)
+Der komplette Aufbau mit Werkzeugaufnahme und dem Stift als Werkzeug.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Pieker.PNG)
+Aufbau der Plattform mit Pieker.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Schaufel.PNG)
+Die Schaufel montiert an der Werkzeugaufnahme.
 
 Das Ausführen der verschiedenen Tätigkeiten wird durch einen Aufsatzarm, der den zuständigen Motor mit dem jeweiligen Aufsatz mechanisch verbindet, ermöglicht. 
 
