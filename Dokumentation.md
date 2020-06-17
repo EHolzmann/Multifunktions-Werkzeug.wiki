@@ -31,6 +31,13 @@ Die [Randbedingungen](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/
 Mittels eines [Teammanagement-Barometers](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Team-Management-Barometer.xlsx) werden während des Projekts Wahrnehmungen der Teammitglieder bezüglich des Projektzustands dokumentiert. Es lassen sich darauf frühzeitig Maßnahmen ableiten, wenn Motivation, Fortschritt oder Ausrichtung des Projekts abnehmen. 
 
 [CAD + Zeichnungen]
+Hier befinden sich die [CAD Daten](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/CAD-Modell) nachdem der Prototyp gefertigt wurde.
+Die folgenden Bilder zeigen den Aufbau des Prototypen in CAD.
+
+![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-1.PNG)
+Dies zeigt die komplette Werkzeug-Plattform.
+
+![]()
 
 Das Ausführen der verschiedenen Tätigkeiten wird durch einen Aufsatzarm, der den zuständigen Motor mit dem jeweiligen Aufsatz mechanisch verbindet, ermöglicht. 
 
