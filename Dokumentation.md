@@ -21,7 +21,7 @@ Der fachliche Kontext ist in folgender Abbildung dargestellt.
 
 Der technische Kontext wird realisiert, in dem den Anforderungen konkrete technische Umsetzungen zugeordnet werden. Diese [technische Kontextabgrenzung](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/TechnischeKontextabgrenzung.xlsx) ermöglicht eine Segmentierung des Projekts in einzelne Arbeitspakete mit konkreten Anforderungen an die jeweilige Umsetzung. 
 
-Für die technischen Umsetzung werden Hardwarekomponenten zugekauft, deren [Datenblätter](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/Datenbl%C3%A4tter) die Spezifikationen der Bauteile erläutern. Als zentrale Steuerung wird ein Raspberry Pi 3B Modell verwendet. 
+Für die technische Umsetzung werden Hardwarekomponenten zugekauft, deren [Datenblätter](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/Datenbl%C3%A4tter) die Spezifikationen der Bauteile erläutern. Als zentrale Steuerung wird ein Raspberry Pi 3B Modell verwendet. 
 
 Es sind 6 [Arbeitspakete](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Arbeitspakete/Arbeitspakete.xlsx) definiert worden. Der Inhalt dieser ist kurz beschrieben und die zugehörigen Komponenten sind aufgeführt. Außerdem ist das zuständige Teammitglied angegeben. Die Workload stellt die Arbeitszeit dar und gibt mit den Beginn- und Enddaten eine Schätzung der beanspruchten Zeit an. 
 Des Weiteren sind die [Vor- und Nachbedingungen der Arbeitspakete](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Arbeitspakete/VorNachbedingungenArbeitspakete.xlsx) aufgeführt. Hier ist auch zu erkennen, dass die Arbeitspakete teilweise aufeinander aufbauen und deshalb unter Umständen auf den Abschluss eines Arbeitspaketes gewartet werden muss.
@@ -30,7 +30,7 @@ Die [Randbedingungen](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/
 
 Mittels eines [Teammanagement-Barometers](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/Team-Management-Barometer.xlsx) werden während des Projekts Wahrnehmungen der Teammitglieder bezüglich des Projektzustands dokumentiert. Es lassen sich darauf frühzeitig Maßnahmen ableiten, wenn Motivation, Fortschritt oder Ausrichtung des Projekts abnehmen. 
 
-Hier befinden sich die [CAD-Daten](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/CAD-Modell) nachdem der Prototyp gefertigt werden soll.
+Hier befinden sich die [CAD-Daten](https://github.com/EHolzmann/Multifunktions-Werkzeug/tree/master/CAD-Modell) nachdenen der Prototyp gefertigt werden soll.
 Die folgenden Bilder zeigen den Aufbau des Prototypen in CAD.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-1.PNG)
@@ -40,7 +40,7 @@ Dies zeigt die komplette Werkzeug-Plattform.
 Auf dieser Platte werden die einzelnen Halterungen und Aufnahmen befestigt.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Akkuhalter.PNG)
-Hier erkennt man die Selbs konstruierte Akkuhalterung für die Stromzufuhr des Raspberry Pi.
+Hier erkennt man die eigenkonstruierte Akkuhalterung für die Stromzufuhr des Raspberry Pi.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Aufsatzhalter.PNG) 
 Die Halterung für die Aufnahme der einzelnen Werkzeuge, mit denen die Jobs durchgeführt werden.
@@ -52,13 +52,13 @@ Dabei handelt es sich um Halterung für die Stromzufuhr der Motoren.
 Das Breadboard wird mittels Halterung am Chassis befestigt. 
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Halterwerkzeug.PNG)
-Die Aufnahme des vorderen Ultraschallsensores und dem Hubmotor zur Werkzeugaufnahme erfolgt mittels dieser Halterung.
+Die Aufnahme des vorderen Ultraschallsensores und dem Hubmotor zur Werkzeugaufnahme erfolgt mithilfe dieser Halterung.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Motorhalter.PNG)
-Diese Halterung ist zuständig für die Aufnahme der Antriebsmotoren, des Lichtsensores und des zweiten Ultraschallsensores. Außerdem wird die Akkuhalterung dort befestigt.
+Diese Halterung ist zuständig für die Aufnahme der Antriebsmotoren, des Lichtsensors und des zweiten Ultraschallsensors. Außerdem wird die Akkuhalterung dort befestigt.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-RasperryPi.PNG)
-Hier ist die Halterung des Rasperrys platziert, über der Batteriehalterung.
+Hier ist die Halterung des Rasperry Pis platziert, über der Batteriehalterung.
 
 ![](https://github.com/EHolzmann/Multifunktions-Werkzeug/blob/master/CAD-Bilder/CAD-Pen.PNG)
 Der komplette Aufbau mit Werkzeugaufnahme und dem Stift als Werkzeug.
