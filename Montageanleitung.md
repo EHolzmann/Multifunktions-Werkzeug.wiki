@@ -27,9 +27,9 @@ Anschließend Lithium-Ionen Akkumulatoren in Halterung einsetzen.
 
 Raspberry-Pi in die untere Hälfte der vorgesehenen Halterung einlegen, obere Hälfte darauf platzieren und M4 Schrauben so durch Bohrungen führen, dass die Schraubenköpfe in der oberen Hälfte der Halterung des Raspberry-Pis liegen. Anschließend Schrauben durch Bohrungen in Plexiglasplatte führen und mit Muttern fixieren. 
 
-3.	Verwendete Bauteile: 3D-gedruckte Halterung zur Aufnahme von Antriebsmotoren, Ultraschallsensor und 5V Akkumulator, 8 x M3 Schrauben, 2 x Antriebsmotor, 1 x Ultraschallsensor, 4 x M2 Schraube, 4 x M2 Mutter
+3.	Verwendete Bauteile: 3D-gedruckte Halterung zur Aufnahme von Antriebsmotoren, Ultraschallsensor und 5V Akkumulator, 8 x M3 Schrauben, 2 x Antriebsmotor, 1 x Ultraschallsensor, 4 x M1 Schraube, 4 x M1 Mutter
 
-[Akkuhalterung fixieren + Schrauben und Muttern] 5V Akkumulator für Raspberry Pi wird in 3D-gedruckter Aufnahme platziert und die zwei Antriebsmotoren werden über jeweils 4 M3 Schrauben an Halterung befestigt. Der Ultraschallsensor wird in die Halterung zwischen den Antriebsmotoren eingesetzt, so dass der Detektionsbereich nach außen gerichtet ist. Über M2 Schrauben und Halterungen an Halterung fixieren.
+[Akkuhalterung fixieren + Schrauben und Muttern] 5V Akkumulator für Raspberry Pi wird in 3D-gedruckter Aufnahme platziert und die zwei Antriebsmotoren werden über jeweils 4 M3 Schrauben an Halterung befestigt. Der Ultraschallsensor wird in die Halterung zwischen den Antriebsmotoren eingesetzt, so dass der Detektionsbereich nach außen gerichtet ist. Über M1 Schrauben und Muttern an Halterung fixieren.
 
 4.	Verwendete Bauteile: Halterung für Breadboard, Breadboard, 2 x M4 Schrauben, 2 x M4 Muttern, 2 x M3 Schraube, 2 x M3 Muttern, Plexiglasplatte mit Montage, 3D-gedruckte Halterung zur Aufnahme von Antriebsmotoren und 5V Akkumulator mit Montage  
 
